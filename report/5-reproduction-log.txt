@@ -1,0 +1,57 @@
+Project 5 | 30 December 2026
+A clean Python 3.12 virtual environment passed pip check after installation from requirements.txt. See environment.txt for installed versions.
+All six retained inputs matched their SHA-256 checksums. The exact WORKBank dataset revision remains unknown.
+All 20 scripts ran. All 24 CSVs matched using pandas assert_frame_equal with check_dtype=False, rtol=1e-5 and atol=1e-7. The two JSON summaries also matched. Plots were regenerated from the reference tables. The CSV check does not cover narrative text or constitute external replication.
+
+Separate sparse least-squares check using the same integrated data
+Model, contrast, estimate and lower and upper 95% limits
+Worker intervals use the main specification. Crossed intervals count the absorbed rank.
+worker FE 1 to 2 -0.506670075716254 -0.6411643277030099 -0.3721758237294981
+worker FE first minus later -0.26038651106799665 -0.3946391998522393 -0.126133822283754
+worker + task FE 1 to 2 -0.4498698854130583 -0.6304516202150271 -0.26928815061108946
+worker + task FE first minus later -0.21553328244027634 -0.3940062074551208 -0.03706035742543187
+
+Running workbank_step3/integrate.py
+Running workbank_step4/baseline.py
+Running workbank_step5/explore.py
+Running workbank_step6/reliability.py
+Running workbank_step7/uncertainty.py
+Running workbank_step8/nonlinear.py
+Running workbank_step9/repetition.py
+Running workbank_step11/threshold_lpm.py
+Running workbank_step12/interactions.py
+Running workbank_step13/skill_security.py
+Running workbank_step14/groups.py
+Running workbank_step15/heterogeneity.py
+Running workbank_step16/task_fe.py
+Running workbank_step17/predict.py
+Running workbank_step18/predict.py
+Running workbank_step19/sensitivity.py
+Running workbank_step21/nested.py
+Running workbank_step22/response_style.py
+Running workbank_step24/reasons.py
+Running workbank_step25/final_qc.py
+MATCH 5-step11-thresholds.csv
+MATCH 5-step12-slopes.csv
+MATCH 5-step13-results.csv
+MATCH 5-step14-groups.csv
+MATCH 5-step15-sensitivity.csv
+MATCH 5-step16-results.csv
+MATCH 5-step17-summary.csv
+MATCH 5-step18-summary.csv
+MATCH 5-step19-summary.csv
+MATCH 5-step21-summary.csv
+MATCH 5-step22-summary.csv
+MATCH 5-step24-reason_by_desire.csv
+MATCH 5-step24-reason_by_desire_enjoyment.csv
+MATCH 5-step25-conditional_logit.csv
+MATCH 5-step25-enjoyment_desire_counts.csv
+MATCH 5-step25-full_df_sensitivity.csv
+MATCH 5-step25-group_cv_folds.csv
+MATCH 5-step25-group_cv_summary.csv
+MATCH 5-step25-metadata_coverage.csv
+MATCH 5-step4-models.csv
+MATCH 5-step5-model_comparison.csv
+MATCH 5-step7-occupation_clustered.csv
+MATCH 5-step8-contrasts.csv
+MATCH 5-step9-models.csv
