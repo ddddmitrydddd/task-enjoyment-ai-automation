@@ -1,0 +1,7 @@
+*.csv
+!results/*.csv
+*.zip
+.venv/
+__pycache__/
+analysis/workbank_step*/*.txt
+analysis/workbank_step*/*.json
