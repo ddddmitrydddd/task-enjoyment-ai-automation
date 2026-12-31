@@ -1,0 +1,17 @@
+block,mode,r2,n
+capability,pooled,0.005057096180786869,5731
+capability,within worker,0.00838863677509305,5731
+capability,held out worker_code,0.0003804449701570789,5731
+capability,held out O*NET-SOC Code,0.001988316445644389,5731
+task requirements,pooled,0.014474947576311625,5731
+task requirements,within worker,0.01680055047059059,5731
+task requirements,held out worker_code,0.006113835654848599,5731
+task requirements,held out O*NET-SOC Code,0.007074387903718326,5731
+occupation,pooled,0.029926007205370087,5731
+occupation,within worker,0.01680055047059059,5731
+occupation,held out worker_code,0.01285876290195338,5731
+occupation,held out O*NET-SOC Code,0.009285600820841466,5731
+worker perceptions,pooled,0.08561757077136078,5731
+worker perceptions,within worker,0.14478007119174663,5731
+worker perceptions,held out worker_code,0.06594362597778058,5731
+worker perceptions,held out O*NET-SOC Code,0.06302968683969874,5731

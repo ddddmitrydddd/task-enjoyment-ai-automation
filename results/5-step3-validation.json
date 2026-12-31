@@ -1,0 +1,62 @@
+{
+  "raw_rows": {
+    "domain_worker_desires (1).csv": 5731,
+    "expert_rated_technological_capability.csv": 2057,
+    "task_statement_with_metadata.csv": 2131,
+    "domain_worker_metadata.csv": 1500
+  },
+  "workers": 1361,
+  "tasks": 844,
+  "occupations": 104,
+  "expert_exact_duplicates_removed": 19,
+  "expert_ids": 53,
+  "onet_task_matches": 2131,
+  "onet_task_text_exact": 2131,
+  "worker_metadata_matches": 5731,
+  "desire_counts": {
+    "1": 826,
+    "2": 1287,
+    "3": 1531,
+    "4": 1230,
+    "5": 857
+  },
+  "expert_n_per_task": {
+    "1": 21,
+    "2": 475,
+    "3": 330,
+    "4": 18
+  },
+  "missing_onet_rows": {
+    "onet_Consequence of Error": 0,
+    "onet_Contact With Others": 0,
+    "onet_Determine Tasks, Priorities and Goals": 0,
+    "onet_Freedom to Make Decisions": 0,
+    "onet_Impact of Decisions on Co-workers or Company Results": 0,
+    "onet_Importance of Repeating Same Tasks": 0,
+    "onet_Assisting and Caring for Others": 0,
+    "onet_Making Decisions and Solving Problems": 0,
+    "onet_Thinking Creatively": 0,
+    "onet_Updating and Using Relevant Knowledge": 0
+  },
+  "missing_onet_occupations": {
+    "onet_Consequence of Error": 0,
+    "onet_Contact With Others": 0,
+    "onet_Determine Tasks, Priorities and Goals": 0,
+    "onet_Freedom to Make Decisions": 0,
+    "onet_Impact of Decisions on Co-workers or Company Results": 0,
+    "onet_Importance of Repeating Same Tasks": 0,
+    "onet_Assisting and Caring for Others": 0,
+    "onet_Making Decisions and Solving Problems": 0,
+    "onet_Thinking Creatively": 0,
+    "onet_Updating and Using Relevant Knowledge": 0
+  },
+  "integrated_rows": 5731,
+  "sha256": {
+    "domain_worker_desires (1).csv": "58e969946a4620bc2f8d1ebed954bfd60daf5798f851df32e79951d2f8b536a2",
+    "expert_rated_technological_capability.csv": "3af00c0c69043cdd0f023fa56f0e076fdd7bb117bed64e046edd234be28197df",
+    "task_statement_with_metadata.csv": "25d67da26125b2c4008c9e9f1590ed4769969f8e19656043bf48be6ef4700d24",
+    "domain_worker_metadata.csv": "33927b3d82030c95a1b45d8bd79bd503fcde977944af142b505338ebd9aa12bd",
+    "db_29_2_text.zip": "67c137c93d6663afcfbd97cc86ab1ff57b21bd6d7c65392462189df5b427823f",
+    "workbank-main.zip": "f3e396a472421f9f6d9e6d71ce7fadbe99968e7d038a3cc0fba09d4aab84671b"
+  }
+}

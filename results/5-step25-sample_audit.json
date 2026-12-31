@@ -1,0 +1,16 @@
+{
+  "worker_rows": 5731,
+  "worker_ids": 1361,
+  "metadata_workers": 1500,
+  "metadata_only": 139,
+  "expert_rows_raw": 2057,
+  "expert_rows_dedup": 2038,
+  "expert_ids_raw": 53,
+  "expert_ids_dedup": 53,
+  "expert_ids_linked": 53,
+  "expert_tasks_all": 846,
+  "expert_tasks_linked": 844,
+  "expert_rows_linked": 2033,
+  "expert_tasks_one_rating": 21,
+  "workers_single_rating": 175
+}
